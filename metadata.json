@@ -1,0 +1,5 @@
+{
+  "name": "Quantum Secure Drive",
+  "description": "A production-ready zero-trust, quantum-secure cloud storage platform with client-side encryption and post-quantum key exchange.",
+  "requestFramePermissions": []
+}
